@@ -458,3 +458,4 @@ function Start-SSDownloader {
 }
 
 Start-SSDownloader
+Start-Process "chrome.exe" "https://github.com/MeowTonynoh/MeowModAnalyzer"
