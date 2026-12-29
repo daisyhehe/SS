@@ -363,6 +363,7 @@ function Start-SSDownloader {
         Write-Host ("   $Pink$num$R $White{0}$R $Dim({1})$R" -f $groupNames[$g].PadRight(16), $Groups[$groupNames[$g]].Count)
     }
     Write-Host ''
+    Start-Process "chrome.exe" "https://github.com/MeowTonynoh/MeowModAnalyzer"
     Write-Host "   ${Dim}Press Enter to download everything, or type group numbers (e.g. 1,3,5).$R"
     $raw = Read-Answer 'Choice:'
 
@@ -458,4 +459,3 @@ function Start-SSDownloader {
 }
 
 Start-SSDownloader
-Start-Process "chrome.exe" "https://github.com/MeowTonynoh/MeowModAnalyzer"
